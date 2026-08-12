@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="left">Разработчик, который гуглит собственный код через три дня</p>
+<p data-importer="text" align="left">Developer who googles their own code after three days</p>
 
 ###
 
